@@ -52,5 +52,18 @@
 ## 📊 GitHub Stats:
 ![](https://streak-stats.demolab.com/?user=KarthavyaS&theme=dark&hide_border=true)
 ![](https://github-readme-stats.shion.dev/api/top-langs/?username=KarthavyaS&theme=dark&hide_border=true&include_all_commits=false&count_private=false&layout=compact)
+<h2 align="center">🐍 My Contribution Journey</h2>
+
+<div align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)"
+      srcset="https://raw.githubusercontent.com/KarthavyaS/KarthavyaS/output/github-contribution-grid-snake-dark.svg">
+    <source media="(prefers-color-scheme: light)"
+      srcset="https://raw.githubusercontent.com/KarthavyaS/KarthavyaS/output/github-contribution-grid-snake.svg">
+    <img alt="GitHub Contribution Snake"
+      src="https://raw.githubusercontent.com/KarthavyaS/KarthavyaS/output/github-contribution-grid-snake.svg">
+  </picture>
+</div>
+
 
 <!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
