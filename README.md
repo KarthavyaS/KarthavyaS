@@ -1,16 +1,13 @@
-<!-- PIXEL DEVELOPER INTRO -->
 
 <div align="center">
 
-<img src="[https://capsule-render.vercel.app/api?type=waving&color=0:090979,50:301B70,100:00D4FF&height=180&section=header&text=KARTHAVYA&fontSize=55&fontColor=ffffff&fontAlignY=38&animation=twinkling&desc=AI%20Engineer%20in%20the%20Making&descAlignY=60&descSize=18](https://capsule-render.vercel.app/api?type=waving\&color=0:090979,50:301B70,100:00D4FF\&height=180\&section=header\&text=KARTHAVYA\&fontSize=55\&fontColor=ffffff\&fontAlignY=38\&animation=twinkling\&desc=AI%20Engineer%20in%20the%20Making\&descAlignY=60\&descSize=18)" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:090979,50:301B70,100:00D4FF&height=180&section=header&text=KARTHAVYA&fontSize=55&fontColor=ffffff&animation=twinkling&desc=AI%20Engineer%20in%20the%20Making&descAlignY=65" width="100%" />
 
-<br/>
-
-<img src="[https://readme-typing-svg.demolab.com?font=Press+Start+2P&size=13&duration=3000&pause=1000&color=00E5FF&center=true&vCenter=true&width=700&height=60&lines=HELLO%2C+WORLD!+%F0%9F%91%BE;AI+ENGINEER+IN+THE+MAKING;BUILDING+INTELLIGENT+THINGS;CODE.+CREATE.+INNOVATE.+REPEAT](https://readme-typing-svg.demolab.com?font=Press+Start+2P\&size=13\&duration=3000\&pause=1000\&color=00E5FF\&center=true\&vCenter=true\&width=700\&height=60\&lines=HELLO%2C+WORLD!+%F0%9F%91%BE;AI+ENGINEER+IN+THE+MAKING;BUILDING+INTELLIGENT+THINGS;CODE.+CREATE.+INNOVATE.+REPEAT)" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=22&duration=2500&pause=800&color=00E5FF&center=true&vCenter=true&width=650&lines=Hello%2C+World!+%F0%9F%91%BE;AI+Engineer+in+the+Making;Building+Intelligent+Things;Code.+Create.+Innovate.+Repeat." />
 
 </div>
 
-<img align="right" width="180" src="[https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif](https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif)" />
+<img align="right" width="180" src="https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif" />
 
 ### 👾 About Me
 
@@ -18,62 +15,25 @@
 - 🤖 AI & ML Enthusiast
 - 🚀 Exploring AI, LLMs & Intelligent Applications
 - 🧩 Turning ideas into real-world projects
-- 🌱 Always learning, experimenting and building
+- 🌱 Always learning and building
 
 <br clear="right"/>
 
 ### ⚡ Currently Exploring
 
-<p align="center"> \<img src="[https://img.shields.io/badge/Artificial_Intelligence-111827?style=for-the-badge&logo=openai&logoColor=00E5FF](https://img.shields.io/badge/Artificial_Intelligence-111827?style=for-the-badge\&logo=openai\&logoColor=00E5FF)"/> \<img src="[https://img.shields.io/badge/Machine_Learning-111827?style=for-the-badge&logo=scikitlearn&logoColor=F7931E](https://img.shields.io/badge/Machine_Learning-111827?style=for-the-badge\&logo=scikitlearn\&logoColor=F7931E)"/> \<img src="[https://img.shields.io/badge/LLM_Applications-111827?style=for-the-badge&logo=googlegemini&logoColor=8E75FF](https://img.shields.io/badge/LLM_Applications-111827?style=for-the-badge\&logo=googlegemini\&logoColor=8E75FF)"/> \<img src="[https://img.shields.io/badge/Full_Stack-111827?style=for-the-badge&logo=react&logoColor=61DAFB](https://img.shields.io/badge/Full_Stack-111827?style=for-the-badge\&logo=react\&logoColor=61DAFB)"/> \</p>
+<p align="center">
+<img src="https://skillicons.dev/icons?i=python,java,c,git,github,fastapi,mysql,supabase&theme=dark" />
+</p>
 
 <div align="center">
 
-### 🕹️ Developer Mode: ON
+### 🕹️ DEVELOPER MODE: ON
 
 `[ CODE ]` → `[ CREATE ]` → `[ INNOVATE ]` → `[ REPEAT ]`
 
-<img src="[https://skillicons.dev/icons?i=java,python,c,git,github,fastapi,mysql,supabase&theme=dark](https://skillicons.dev/icons?i=java,python,c,git,github,fastapi,mysql,supabase\&theme=dark)" />
-
-<br/>
-
-**"Dream in pixels. Build with logic. Think with AI."** ✨
+**Dream in pixels. Build with logic. Think with AI.** ✨
 
 </div>
-
-<!-- END PIXEL DEVELOPER INTRO -->
-
-
-### 👾 About Me
-
-- 💻 CSE Undergraduate
-- 🤖 AI & ML Enthusiast
-- 🚀 Exploring AI, LLMs & Intelligent Applications
-- 🧩 Turning ideas into real-world projects
-- 🌱 Always learning, experimenting and building
-
-\<br clear="right"/>
-
-### ⚡ Currently Exploring
-
-\<p align="center">   \<img src="[https://img.shields.io/badge/Artificial_Intelligence-111827?style=for-the-badge&logo=openai&logoColor=00E5FF](https://img.shields.io/badge/Artificial_Intelligence-111827?style=for-the-badge\&logo=openai\&logoColor=00E5FF)"/>   \<img src="[https://img.shields.io/badge/Machine_Learning-111827?style=for-the-badge&logo=scikitlearn&logoColor=F7931E](https://img.shields.io/badge/Machine_Learning-111827?style=for-the-badge\&logo=scikitlearn\&logoColor=F7931E)"/>   \<img src="[https://img.shields.io/badge/LLM_Applications-111827?style=for-the-badge&logo=googlegemini&logoColor=8E75FF](https://img.shields.io/badge/LLM_Applications-111827?style=for-the-badge\&logo=googlegemini\&logoColor=8E75FF)"/>   \<img src="[https://img.shields.io/badge/Full_Stack-111827?style=for-the-badge&logo=react&logoColor=61DAFB](https://img.shields.io/badge/Full_Stack-111827?style=for-the-badge\&logo=react\&logoColor=61DAFB)"/> \</p>
-
-\<div align="center">
-
-### 🕹️ Developer Mode: ON
-
-`[ CODE ]` → `[ CREATE ]` → `[ INNOVATE ]` → `[ REPEAT ]`
-
-\<img src="[https://skillicons.dev/icons?i=java,python,c,git,github,fastapi,mysql,supabase&theme=dark](https://skillicons.dev/icons?i=java,python,c,git,github,fastapi,mysql,supabase\&theme=dark)" />
-
-\<br/>
-
-**"Dream in pixels. Build with logic. Think with AI."** ✨
-
-\</div>
-
-\<!-- ========== END PIXEL DEVELOPER INTRO ========== -->
-
-
 
 ## 🌐 Socials:
 [![Discord](https://img.shields.io/badge/Discord-%237289DA.svg?logo=discord&logoColor=white)](https://discord.gg/https://discord.com/users/1423697371245576202) [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/https://www.linkedin.com/in/karthavya-s-7a170332b) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:karthavya2709@gmail.com) 
