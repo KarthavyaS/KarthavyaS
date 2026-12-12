@@ -108,11 +108,18 @@ Deploy it, break it,<br/>fix it, repeat
 
 <div align="center">
 
+![](https://img.shields.io/github/followers/KarthavyaS?style=for-the-badge&label=FOLLOWERS&color=FF3CAC&labelColor=1a1a2e)
+![](https://img.shields.io/github/stars/KarthavyaS?style=for-the-badge&label=STARS&color=00F5D4&labelColor=1a1a2e)
+
+<br/>
+
+<img src="https://streak-stats.demolab.com/?user=KarthavyaS&theme=radical&hide_border=true&card_width=700" width="90%" alt="streak numbers"/>
+
 <img src="https://raw.githubusercontent.com/KarthavyaS/KarthavyaS/output/github-contribution-grid-snake-dark.svg" width="100%" alt="snake"/>
 
-</div>
+<img src="https://github-readme-stats.shion.dev/api/?username=KarthavyaS&show_icons=true&theme=radical&hide_border=true&include_all_commits=true&count_private=true&card_width=700" width="90%" alt="stats numbers"/>
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:FF3CAC,50:784BA0,100:00F5D4&height=3&section=header" width="100%"/>
+</div>
 
 ## 07 · SAY HI
 
