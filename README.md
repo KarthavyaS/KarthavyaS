@@ -1,12 +1,12 @@
-\<!-- PIXEL DEVELOPER INTRO -->
+<!-- PIXEL DEVELOPER INTRO -->
 
-\<div align="center">
+<div align="center">
 
-\<img src="[https://capsule-render.vercel.app/api?type=waving&color=0:090979,50:301B70,100:00D4FF&height=180&section=header&text=KARTHAVYA&fontSize=55&fontColor=ffffff&fontAlignY=38&animation=twinkling&desc=AI%20Engineer%20in%20the%20Making&descAlignY=60&descSize=18](https://capsule-render.vercel.app/api?type=waving\&color=0:090979,50:301B70,100:00D4FF\&height=180\&section=header\&text=KARTHAVYA\&fontSize=55\&fontColor=ffffff\&fontAlignY=38\&animation=twinkling\&desc=AI%20Engineer%20in%20the%20Making\&descAlignY=60\&descSize=18)" width="100%"/>
+<img src="[https://capsule-render.vercel.app/api?type=waving&color=0:090979,50:301B70,100:00D4FF&height=180&section=header&text=KARTHAVYA&fontSize=55&fontColor=ffffff&fontAlignY=38&animation=twinkling&desc=AI%20Engineer%20in%20the%20Making&descAlignY=60&descSize=18](https://capsule-render.vercel.app/api?type=waving\&color=0:090979,50:301B70,100:00D4FF\&height=180\&section=header\&text=KARTHAVYA\&fontSize=55\&fontColor=ffffff\&fontAlignY=38\&animation=twinkling\&desc=AI%20Engineer%20in%20the%20Making\&descAlignY=60\&descSize=18)" width="100%"/>
 
-\<br/>
+<br/>
 
-\<img src="[https://readme-typing-svg.demolab.com?font=Press+Start+2P&size=13&duration=3000&pause=1000&color=00E5FF&center=true&vCenter=true&width=700&height=60&lines=HELLO%2C+WORLD!+%F0%9F%91%BE;AI+ENGINEER+IN+THE+MAKING;BUILDING+INTELLIGENT+THINGS;CODE.+CREATE.+INNOVATE.+REPEAT](https://readme-typing-svg.demolab.com?font=Press+Start+2P\&size=13\&duration=3000\&pause=1000\&color=00E5FF\&center=true\&vCenter=true\&width=700\&height=60\&lines=HELLO%2C+WORLD!+%F0%9F%91%BE;AI+ENGINEER+IN+THE+MAKING;BUILDING+INTELLIGENT+THINGS;CODE.+CREATE.+INNOVATE.+REPEAT)" />
+<img src="[https://readme-typing-svg.demolab.com?font=Press+Start+2P&size=13&duration=3000&pause=1000&color=00E5FF&center=true&vCenter=true&width=700&height=60&lines=HELLO%2C+WORLD!+%F0%9F%91%BE;AI+ENGINEER+IN+THE+MAKING;BUILDING+INTELLIGENT+THINGS;CODE.+CREATE.+INNOVATE.+REPEAT](https://readme-typing-svg.demolab.com?font=Press+Start+2P\&size=13\&duration=3000\&pause=1000\&color=00E5FF\&center=true\&vCenter=true\&width=700\&height=60\&lines=HELLO%2C+WORLD!+%F0%9F%91%BE;AI+ENGINEER+IN+THE+MAKING;BUILDING+INTELLIGENT+THINGS;CODE.+CREATE.+INNOVATE.+REPEAT)" />
 
 </div>
 
