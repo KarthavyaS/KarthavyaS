@@ -12,4 +12,4 @@ Java · C · Python · FastAPI · MySQL · Git · Supabase · ORM · Figma
 - Exploring AI and LLM apps
 
 ### Contact
-[LinkedIn](https://www.linkedin.com/in/karthavya-s-7a170332b) · [Email](mailto:karthavya2709@gmail.com) · [Portfolio](portfolio-production-b9e353a9.up.railway.app)
+[LinkedIn](https://www.linkedin.com/in/karthavya-s-7a170332b) · [Email](mailto:karthavya2709@gmail.com) · [Portfolio](portfolio-production-b9e353a9.up.railway.app) · [X](https://x.com/karthavyas)
