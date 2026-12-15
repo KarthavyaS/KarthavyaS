@@ -4,7 +4,7 @@ CSE undergrad building full-stack apps and designing the UI for them.
 Currently mastering Java and DSA, exploring AI and LLM apps.
 
 ### Tech
-Java · C · Python · FastAPI · MySQL · Supabase · Prisma · Figma · Git
+Java · C · Python · FastAPI · MySQL · Git · Supabase · ORM · Figma
 
 ### Currently
 - Strengthening Java + DSA
