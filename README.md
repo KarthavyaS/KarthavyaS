@@ -1,10 +1,8 @@
- <div align="center">
+<div align="center">
 
-# Hi, I'm Karthavya S
+![Hi, I'm Karthavya](header.svg)
 
-**Aspiring AI Engineer | Software Developer**
-
-Building practical solutions through AI and software engineering.
+*Building AI that explains its decisions and solves real problems.*
 
 </div>
 
@@ -18,14 +16,12 @@ Computer Science Engineering student interested in AI engineering, machine learn
 
 ## Tech Stack
 
-**Languages:** Python · Java · JavaScript · TypeScript
+| Area | Tools |
+|---|---|
+| **Languages** | `Python` `Java` `JavaScript` |
+| **Frontend** | `HTML` `CSS` |
+| **Backend** | `FastAPI` `PostgreSQL` `SQLite` |
+| **AI & Data** | `XGBoost` `scikit-learn` `Pandas`  |
+| **Cloud** | `AWS Lambda` `AWS SES` `Twilio` |
 
-**Frontend:** React · HTML · CSS · Tailwind CSS
-
-**Backend:** FastAPI
-
-**Databases:** PostgreSQL · SQLite · SQL
-
-**AI/ML:** Scikit-learn · XGBoost · Pandas · NumPy
-
-**Tools:** Git · GitHub · AWS
+<!-- Add your other images here -->
