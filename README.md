@@ -26,15 +26,4 @@
 | **AI & Data** | `XGBoost` `scikit-learn` `Pandas` `OR-Tools` |
 | **Cloud** | `AWS Lambda` `AWS SES` `Twilio` |
 
----
-
-## Projects
-
-| Project | What it does |
-|---|---|
-| ❄️ **FrostFirst** | Crop-frost alerts that rank which field to protect first |
-| 🌊 **FloodGuard** | Ward-level flood-risk prediction for Tamil Nadu |
-| ✈️ **APIx** | Airfare price index for India |
-| 🗣️ **Bhasha Setu** | Hindi–Santali translation for Android *(in progress)* |
-
 <!-- Add your other images here -->
