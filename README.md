@@ -1,10 +1,6 @@
-<!-- Add your banner image here -->
-
 <div align="center">
 
-# Hi, I'm Karthuu 👋
-
-**Computer Science Student · Aspiring AI Engineer**
+![Hi, I'm Karthavya](header.svg)
 
 *Building AI that explains its decisions and solves real problems.*
 
