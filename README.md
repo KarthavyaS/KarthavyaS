@@ -1,15 +1,44 @@
-### Hi, I'm Karthavya 👋
+<!-- Add your banner image here -->
 
-CSE undergrad building full-stack apps and designing the UI for them.
-Currently mastering Java and DSA, exploring AI and LLM apps.
+<div align="center">
 
-### Tech
-Java · C · Python · FastAPI · MySQL · Git · Supabase · ORM · Figma
+# Hi, I'm Karthuu 👋
 
-### Currently
-- Strengthening Java + DSA
-- Building full-stack projects
-- Exploring AI and LLM apps
+**Computer Science Student · Aspiring AI Engineer**
 
-### Contact
-[LinkedIn](https://www.linkedin.com/in/karthavya-s-7a170332b) · [Email](mailto:karthavya2709@gmail.com) · [Portfolio](portfolio-production-b9e353a9.up.railway.app) · [Twitter](https://x.com/karthavyas)
+*Building AI that explains its decisions and solves real problems.*
+
+</div>
+
+---
+
+## About Me
+
+- 🎓 Rajalakshmi Engineering College (2024 batch)
+- 🧠 Interested in symbolic AI, operations research and constraint satisfaction
+- 🌱 Learning Python and practising DSA in Java
+
+---
+
+## Tech Stack
+
+| Area | Tools |
+|---|---|
+| **Languages** | `Python` `Java` `TypeScript` `JavaScript` |
+| **Frontend** | `React` `Tailwind CSS` `HTML` `CSS` |
+| **Backend** | `FastAPI` `PostgreSQL` `SQLite` |
+| **AI & Data** | `XGBoost` `scikit-learn` `Pandas` `OR-Tools` |
+| **Cloud** | `AWS Lambda` `AWS SES` `Twilio` |
+
+---
+
+## Projects
+
+| Project | What it does |
+|---|---|
+| ❄️ **FrostFirst** | Crop-frost alerts that rank which field to protect first |
+| 🌊 **FloodGuard** | Ward-level flood-risk prediction for Tamil Nadu |
+| ✈️ **APIx** | Airfare price index for India |
+| 🗣️ **Bhasha Setu** | Hindi–Santali translation for Android *(in progress)* |
+
+<!-- Add your other images here -->
